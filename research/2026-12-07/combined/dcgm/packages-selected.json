@@ -1,0 +1,23 @@
+[
+  {
+    "Package": "datacenter-gpu-manager-4-proprietary",
+    "Version": "1:4.8.0-2",
+    "Filename": "./datacenter-gpu-manager-4-proprietary_4.8.0-2_amd64.deb",
+    "Size": "5559210",
+    "SHA256": "f5dbddb35182f61640dff0b3835c07cb8bc324674b7e2a12a1988eee3b6e825e"
+  },
+  {
+    "Package": "datacenter-gpu-manager-4-python3",
+    "Version": "1:4.8.0-2",
+    "Filename": "./datacenter-gpu-manager-4-python3_4.8.0-2_amd64.deb",
+    "Size": "117992",
+    "SHA256": "95cb6d95ccbf08f43445db3ab506ccf2d21f295aadfb23e8102e770eab0d5b80"
+  },
+  {
+    "Package": "libdcgm",
+    "Version": "1:4.8.0-2",
+    "Filename": "./libdcgm_4.8.0-2_amd64.deb",
+    "Size": "2438596",
+    "SHA256": "6e4e607c68421fdf6cd95b9123a8177dd02a743f02c9bf009ed73ebdb8809aac"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "remote_tar": {
+    "size": 1727536,
+    "sha256": "f33be0ba4c3798311bec7d5fd0a76d58164cf71bc3a5e4ec8cf9bc828257424b"
+  },
+  "delivered_zip": {
+    "name": "Eidolon-Qwen-combinaisons-2026-12-07-preuves.zip",
+    "size": 4735867,
+    "sha256": "3e63f11db878d8fc0da44c1b3f50862b2782fbd9926374d61e401fec2561f95e"
+  },
+  "members": 730,
+  "manifest": "MANIFEST-SHA256.json",
+  "verification": "All per-file SHA256 values verified after transfer; ZIP contents equal tar contents."
+}

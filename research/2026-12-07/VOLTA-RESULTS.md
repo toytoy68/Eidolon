@@ -71,3 +71,8 @@ Restent à qualifier avant adoption générale : vision et MTP combinés avec FA
 ## Reproduction
 
 Sources et prompts dans `scripts/`, patch dans `volta.patch`, résultats détaillés dans `volta-summary.json`. Les scripts conservent les chemins de ce banc et le modèle local existant. Toute reprise doit créer de nouveaux dossiers/unités pour ne pas écraser les preuves. Les poids, runtimes et corpus de production ne sont pas redistribués.
+
+
+## Complément : profils combinés, MCP et DCGM
+
+Voir [les résultats du lot suivant](COMBINED-RESULTS.md) : 308 requêtes évaluées, compromis MTP/document, régression de décision mémoire avec les grands lots, lecture DCGM de base et limites des contrôles OAuth. Ce complément ne remplace pas les mesures ci-dessus.

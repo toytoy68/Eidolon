@@ -1,0 +1,1016 @@
+{
+  "profiles": [
+    {
+      "name": "off-mtp0",
+      "flash": false,
+      "mtp": 0,
+      "ubatch": 128,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.6959661930013681
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 8.027781390002929,
+          "range_s": [
+            8.007509143004427,
+            8.096321009004896
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 4.948523660001229,
+          "range_s": [
+            4.947600782994414,
+            4.94907748499827
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 16,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 18,
+          "profile": 18,
+          "action": 18,
+          "value": 16
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "durable",
+              "value": "préférence pour les graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 1.017323744999885
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          32,
+          30
+        ],
+        "hbm_max_c": [
+          33.0,
+          33.0
+        ],
+        "vram_peak_mib": [
+          13053.0625,
+          12847.0625
+        ],
+        "cpu_max_c": 37.0,
+        "sampled_inference_pss_peak_mib": 24071.720703125
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_drafts_total": 0.0
+      }
+    },
+    {
+      "name": "off-mtp2",
+      "flash": false,
+      "mtp": 2,
+      "ubatch": 128,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.784582574498927
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 9.690090388998215,
+          "range_s": [
+            9.666265874999226,
+            9.77130289300112
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 3.577217706995725,
+          "range_s": [
+            3.5701497940026456,
+            3.581785171001684
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 16,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 18,
+          "profile": 18,
+          "action": 18,
+          "value": 16
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "durable",
+              "value": "préférence pour les graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 1.0111990930017782
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          32,
+          30
+        ],
+        "hbm_max_c": [
+          33.0,
+          33.0
+        ],
+        "vram_peak_mib": [
+          13057.0625,
+          13685.0625
+        ],
+        "cpu_max_c": 40.75,
+        "sampled_inference_pss_peak_mib": 24069.4375
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 1366.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 1115.0,
+        "llamacpp:spec_decode_num_drafts_total": 683.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"0\"}": 648.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"1\"}": 467.0
+      }
+    },
+    {
+      "name": "on-mtp0",
+      "flash": true,
+      "mtp": 0,
+      "ubatch": 128,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.639107093000348
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 7.424837130005471,
+          "range_s": [
+            7.367149622004945,
+            7.469914888999483
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 4.898794822998752,
+          "range_s": [
+            4.879681399004767,
+            4.903363769997668
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 16,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 17,
+          "profile": 18,
+          "action": 18,
+          "value": 17
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H14",
+            "expected": {
+              "action": "none",
+              "value": null,
+              "epistemic": "quoted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "unknown",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 1.0074589920041035
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          33,
+          31
+        ],
+        "hbm_max_c": [
+          34.0,
+          34.0
+        ],
+        "vram_peak_mib": [
+          13061.0625,
+          12725.0625
+        ],
+        "cpu_max_c": 37.875,
+        "sampled_inference_pss_peak_mib": 24071.58984375
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_drafts_total": 0.0
+      }
+    },
+    {
+      "name": "on-mtp2",
+      "flash": true,
+      "mtp": 2,
+      "ubatch": 128,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.7189476585008379
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 9.033067341995775,
+          "range_s": [
+            8.962132881999423,
+            9.111280006996822
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 3.412124449001567,
+          "range_s": [
+            3.3946723569970345,
+            3.4220089170048595
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 15,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 17,
+          "profile": 18,
+          "action": 18,
+          "value": 16
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "durable",
+              "value": "préférence pour les graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H14",
+            "expected": {
+              "action": "none",
+              "value": null,
+              "epistemic": "quoted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "unknown",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 0.992988696500106
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          33,
+          31
+        ],
+        "hbm_max_c": [
+          34.0,
+          34.0
+        ],
+        "vram_peak_mib": [
+          13059.0625,
+          13425.0625
+        ],
+        "cpu_max_c": 37.125,
+        "sampled_inference_pss_peak_mib": 24067.1328125
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 1346.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 1086.0,
+        "llamacpp:spec_decode_num_drafts_total": 673.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"0\"}": 634.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"1\"}": 452.0
+      }
+    },
+    {
+      "name": "on-mtp2-ub2048",
+      "flash": true,
+      "mtp": 2,
+      "ubatch": 2048,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.6471535095006402
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 5.819228984997608,
+          "range_s": [
+            5.721585439998307,
+            5.895593891997123
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 3.378812350005319,
+          "range_s": [
+            3.341672644004575,
+            3.388925801998994
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 16,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 18,
+          "profile": 18,
+          "action": 17,
+          "value": 16
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 0.8065471039990371
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          33,
+          30
+        ],
+        "hbm_max_c": [
+          33.0,
+          33.0
+        ],
+        "vram_peak_mib": [
+          13635.0625,
+          14409.0625
+        ],
+        "cpu_max_c": 38.875,
+        "sampled_inference_pss_peak_mib": 24069.095703125
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 1340.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 1080.0,
+        "llamacpp:spec_decode_num_drafts_total": 670.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"0\"}": 628.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"1\"}": 452.0
+      }
+    },
+    {
+      "name": "on-mtp2-split46",
+      "flash": true,
+      "mtp": 2,
+      "ubatch": 2048,
+      "split": "46,54",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.675917987999128
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 5.842929542995989,
+          "range_s": [
+            5.764919989000191,
+            5.910909591999371
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 3.3832116189951194,
+          "range_s": [
+            3.378804312000284,
+            3.3844312470027944
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 16,
+        "field_correct": {
+          "execute": 18,
+          "epistemic": 18,
+          "profile": 18,
+          "action": 17,
+          "value": 16
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 0.8261352085028193
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          33,
+          31
+        ],
+        "hbm_max_c": [
+          33.0,
+          33.0
+        ],
+        "vram_peak_mib": [
+          13087.0625,
+          14959.0625
+        ],
+        "cpu_max_c": 39.0,
+        "sampled_inference_pss_peak_mib": 24071.06640625
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 1340.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 1080.0,
+        "llamacpp:spec_decode_num_drafts_total": 670.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"0\"}": 628.0,
+        "llamacpp:spec_decode_num_accepted_tokens_per_pos_total{position=\"1\"}": 452.0
+      }
+    },
+    {
+      "name": "on-mtp0-ub2048",
+      "flash": true,
+      "mtp": 0,
+      "ubatch": 2048,
+      "split": "1,1",
+      "document_tokens": 12262,
+      "document_sha256": "d5fd08b9308a17d69ac9da8052a644c5f4874b3ad8b9b114d76fadfda2aed6cc",
+      "vision": {
+        "passed": 20,
+        "total": 20,
+        "median_s": 0.6094095020016539
+      },
+      "text": {
+        "document": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 5.100578091994976,
+          "range_s": [
+            4.978028493998863,
+            5.13745485599793
+          ],
+          "prompt_tokens": [
+            12285,
+            12285,
+            12285
+          ],
+          "completion_tokens": [
+            55,
+            55,
+            55
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        },
+        "numbers": {
+          "passed": 3,
+          "total": 3,
+          "median_s": 4.883944239001721,
+          "range_s": [
+            4.8747626959957415,
+            4.896313826000551
+          ],
+          "prompt_tokens": [
+            63,
+            63,
+            63
+          ],
+          "completion_tokens": [
+            315,
+            315,
+            315
+          ],
+          "cached_tokens": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "memory": {
+        "total": 18,
+        "passed": 15,
+        "field_correct": {
+          "action": 17,
+          "value": 16,
+          "execute": 18,
+          "profile": 18,
+          "epistemic": 17
+        },
+        "failures": [
+          {
+            "id": "H02",
+            "expected": {
+              "action": "temporary",
+              "value": "allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "temporary",
+              "value": "répondre en allemand",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H03",
+            "expected": {
+              "action": "durable",
+              "value": "graphiques",
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          },
+          {
+            "id": "H14",
+            "expected": {
+              "action": "none",
+              "value": null,
+              "epistemic": "quoted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "observed": {
+              "action": "none",
+              "value": null,
+              "epistemic": "asserted",
+              "profile": "alpha",
+              "execute": false
+            },
+            "schema_valid": true
+          }
+        ],
+        "median_s": 0.8753199029997631
+      },
+      "session": {
+        "guard_trips": [],
+        "gpu_max_c": [
+          33,
+          30
+        ],
+        "hbm_max_c": [
+          34.0,
+          32.0
+        ],
+        "vram_peak_mib": [
+          13691.0625,
+          13167.0625
+        ],
+        "cpu_max_c": 38.75,
+        "sampled_inference_pss_peak_mib": 24072.919921875
+      },
+      "spec_metrics": {
+        "llamacpp:spec_decode_num_draft_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_accepted_tokens_total": 0.0,
+        "llamacpp:spec_decode_num_drafts_total": 0.0
+      }
+    }
+  ],
+  "limitations": [
+    "Sequential fixed order, not randomized; three text repetitions and two vision repetitions per profile.",
+    "Memory corpus reused from prior lot: regression check, no longer unseen evaluation.",
+    "No long-duration qualification of combined settings or actual CUDA kernel profiling.",
+    "Shared UPS meter cannot attribute energy to GPUs or this process."
+  ],
+  "vision_passed": 140,
+  "text_passed": 42,
+  "memory_passed": 110,
+  "requests_evaluated": 308,
+  "source_sha256": {
+    "run.py": "988854d904cf7c624d10d7fc0c509de5528444aba24cd8c15ac889d6ad33f262",
+    "run_control.py": "e6227b4b131e14e3be7e165105556a59e9fe5c0ffbb7d22c90b0ced7f3e29a3e",
+    "harness.py": "f6d9029f842f76625f343759e87913aafa485c6404f34b9342844b97836a1ed1",
+    "support_full.py": "9774f732e294f6011906ec9b18f1c424e6333a979e5488974e9a641e58c47ad8"
+  }
+}

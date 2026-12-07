@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "uid": 1000,
+  "isolation": "bwrap unshare-all; cap-drop ALL; read-only /usr /sys packages; only V100 device nodes + nvidiactl; tmpfs writable; no host home or network; not a VM"
+}
