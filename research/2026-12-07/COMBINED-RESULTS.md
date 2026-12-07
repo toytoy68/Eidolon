@@ -80,3 +80,8 @@ Les moteurs de test et les unités du banc sont arrêtés, les ports 18084/18085
 Bases de travail : Eidolon `6c827dd3c2261625d4433da3c822fdaf94c39d8f`, Core `b56b44132b695184e618f76925965495d66a0a00`, Memory `685ab5ea95479d2173c666cba3ca614d2dc690e4`, branche `research/veille-followup-2026-12-07`. Aucun nouveau test logiciel des dépôts Core/Memory n'est compté dans ce lot.
 
 Sources du banc : `/srv/eidolon/apps/benchmarks/qwen-combined-20261207`. Les scripts exportés dans ce dépôt reçoivent uniquement un en-tête de présentation si nécessaire ; les sources exactes exécutées et leurs empreintes sont conservées dans l'archive de preuves. Les chemins de fixtures et de modèles doivent exister pour une reproduction ; les poids ne sont pas inclus.
+
+
+## Suite : candidat mémoire corrigé et évalué
+
+Le [lot mémoire suivant](https://github.com/toytoy68/Eidolon-Memory-Engine/blob/c5780c471c9f10c2c769373fa57869ebb2a3294b/docs/research/2026-12-07-memory-contract.md) atteint 18/18 régressions et 36/36 nouveaux cas sur chacun des profils MTP0/MTP2 avec un contrat v4 illustré et une pénalité de présence nulle. Il conserve FA et les grands lots, avec un coût de contexte supplémentaire. Cela ne réécrit pas les résultats du présent lot et ne constitue pas un déploiement ou une qualification générale du runtime.
