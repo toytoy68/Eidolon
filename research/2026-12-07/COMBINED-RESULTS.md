@@ -85,3 +85,10 @@ Sources du banc : `/srv/eidolon/apps/benchmarks/qwen-combined-20261207`. Les scr
 ## Suite : candidat mémoire corrigé et évalué
 
 Le [lot mémoire suivant](https://github.com/toytoy68/Eidolon-Memory-Engine/blob/c5780c471c9f10c2c769373fa57869ebb2a3294b/docs/research/2026-12-07-memory-contract.md) atteint 18/18 régressions et 36/36 nouveaux cas sur chacun des profils MTP0/MTP2 avec un contrat v4 illustré et une pénalité de présence nulle. Il conserve FA et les grands lots, avec un coût de contexte supplémentaire. Cela ne réécrit pas les résultats du présent lot et ne constitue pas un déploiement ou une qualification générale du runtime.
+
+
+## Suite qualifiée : multi-tours, endurance et JSON strict
+
+[Rapport complet mémoire et endurance](https://github.com/toytoy68/Eidolon-Memory-Engine/blob/90c35d578afd4113b49dbf16634b79d1499b6ec1/docs/research/2026-12-07-memory-multiturn.md). V5 : 128/128 décisions multi-tours, 128/128 états et contrôles de contexte, 36/36 non-régression et 13 tests unitaires. Endurance 1 800,303 s : 801/801 valeurs exactes après extraction, mais 155 réponses avec balises Markdown. Le schéma de sortie imposé passe ensuite 12/12 cas en JSON brut ; il n'a pas subi une seconde endurance de 30 minutes. GPU max 34/31 °C, HBM 34/34 °C, aucune nouvelle erreur ECC ni alerte matérielle.
+
+DCGM avancé : cinq champs lus sur les deux V100 au repos (10/10 valides) avec capacité administrateur ponctuelle et environnement isolé. Le premier chargement depuis /run noexec a échoué ; correction du seul répertoire temporaire vers /var/tmp. Aucun changement de RmProfilingAdminOnly, aucun déploiement d'exporteur. Les mesures en charge restent à qualifier. Les contrôles OAuth scopes/révocation restent ouverts. Mémoire réelle et modèle de production inchangés ; GPU libérés, services actifs, WALL-E éteint.
