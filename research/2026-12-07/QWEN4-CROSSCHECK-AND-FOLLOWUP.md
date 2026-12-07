@@ -32,3 +32,8 @@ Chez Eidolon : 2×V100 SXM2 16 GiB NVLink ; UD-Q4_K_XL (donc comparaison non iso
 5. Avant toute montée en puissance, fixer seuils ECC/Xid, températures, mémoire GPU, durée et politique de rollback. Ne pas ajouter de jobs GPU pendant le cycle en cours.
 
 **Aucun remplacement de Gemma, déploiement, modification de pilotes, WOL ou reconfiguration matérielle autorisé par cette étude.**
+
+
+## Mise à jour après clôture et nouveau lot
+
+Cet instantané de 09:40 est historique. Voir [la référence finale vérifiée](QWEN4-FINAL-BASELINE.md), puis [les nouveaux résultats Volta et délégation locale](VOLTA-RESULTS.md). La campagne originale est terminée ; ses résultats intermédiaires ne constituent pas le classement final.

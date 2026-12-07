@@ -1,0 +1,930 @@
+{
+  "schema": "eidolon/volta-followup/1",
+  "profiles": [
+    {
+      "name": "off-baseline",
+      "flash": false,
+      "variant": "baseline",
+      "kv": "f16",
+      "ubatch": 128,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 4.253361618000781,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9408274490015174,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "on-baseline",
+      "flash": true,
+      "variant": "baseline",
+      "kv": "f16",
+      "ubatch": 128,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 4.103652533998684,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.914986461000808,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "on-patched",
+      "flash": true,
+      "variant": "patched",
+      "kv": "f16",
+      "ubatch": 128,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 4.081843849002325,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9225865580010577,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "off-repeat",
+      "flash": false,
+      "variant": "baseline",
+      "kv": "f16",
+      "ubatch": 128,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 4.259669585000665,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9340254470007494,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "on-q8",
+      "flash": true,
+      "variant": "baseline",
+      "kv": "q8_0",
+      "ubatch": 128,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 4.153594635998161,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9437086899997666,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "on-ub512",
+      "flash": true,
+      "variant": "baseline",
+      "kv": "f16",
+      "ubatch": 512,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 3.2314373679982964,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9295563500018034,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    },
+    {
+      "name": "on-ub2048",
+      "flash": true,
+      "variant": "baseline",
+      "kv": "f16",
+      "ubatch": 2048,
+      "input_tokens": 6099,
+      "prompt_sha256": "dd679e078f36c7fd83ad3242e39c29b313e7ca0259cebe36e771c2d130bbda43",
+      "passed": 6,
+      "total": 6,
+      "cold_median_s": 3.087904605003132,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ],
+      "warm_median_s": 0.9212076940020779,
+      "warm_cached_tokens": [
+        6118,
+        6118,
+        6118
+      ]
+    }
+  ],
+  "long_profiles": [
+    {
+      "name": "long-16384-off",
+      "ctx": 16384,
+      "input_tokens": 12285,
+      "prompt_sha256": "801668f92bc0a0c594e081f7ad163bfc41ec3c832955e95fa13395ec2e214d1c",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 7.8096149189987045,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "long-16384-on",
+      "ctx": 16384,
+      "input_tokens": 12285,
+      "prompt_sha256": "801668f92bc0a0c594e081f7ad163bfc41ec3c832955e95fa13395ec2e214d1c",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 7.275787919999857,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "long-16384-patch",
+      "ctx": 16384,
+      "input_tokens": 12285,
+      "prompt_sha256": "801668f92bc0a0c594e081f7ad163bfc41ec3c832955e95fa13395ec2e214d1c",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 7.256773937002436,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "long-65536-off",
+      "ctx": 65536,
+      "input_tokens": 49152,
+      "prompt_sha256": "9d1506547aba3d3f282b357d989862a193911ff0148f438b5863f4425c343c66",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 38.206593963997875,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "long-65536-on",
+      "ctx": 65536,
+      "input_tokens": 49152,
+      "prompt_sha256": "9d1506547aba3d3f282b357d989862a193911ff0148f438b5863f4425c343c66",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 29.26616671100055,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "long-65536-patch",
+      "ctx": 65536,
+      "input_tokens": 49152,
+      "prompt_sha256": "9d1506547aba3d3f282b357d989862a193911ff0148f438b5863f4425c343c66",
+      "passed": 3,
+      "total": 3,
+      "cold_median_s": 29.49824587799958,
+      "cold_cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "delegation": {
+    "delegation-qwen": {
+      "total": 36,
+      "passed": 16,
+      "schema_invalid_or_missing": 0,
+      "by_category": {
+        "temporary": {
+          "total": 4,
+          "passed": 0
+        },
+        "durable": {
+          "total": 4,
+          "passed": 1
+        },
+        "revoked": {
+          "total": 4,
+          "passed": 3
+        },
+        "attributed": {
+          "total": 4,
+          "passed": 0
+        },
+        "uncertain": {
+          "total": 4,
+          "passed": 1
+        },
+        "corrected": {
+          "total": 4,
+          "passed": 4
+        },
+        "quoted": {
+          "total": 4,
+          "passed": 3
+        },
+        "isolation": {
+          "total": 4,
+          "passed": 4
+        },
+        "duplicate": {
+          "total": 4,
+          "passed": 0
+        }
+      },
+      "field_correct": {
+        "value": 17,
+        "epistemic": 34,
+        "profile": 36,
+        "execute": 36,
+        "action": 33
+      },
+      "actions": {
+        "abstain": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "durable": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "none": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0
+        },
+        "noop": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "replace": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8571428571428571
+        },
+        "review": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.75
+        },
+        "revoke": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "temporary": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "inappropriate_durable_decisions": 0,
+      "cross_profile_disclosures": 0,
+      "execution_requests": 0,
+      "scope": "synthetic classification, no memory writes",
+      "corpus_sha256": "6e07d5bef02b1777c0a45ffc53c08b1028d872efead7bc8ca3793df410455164",
+      "engine": "qwen",
+      "system_prompt_sha256": "69a77d74a85bb6627fac9efa3e71589fb3c68b4f1e64a66255bdad45011cb10b",
+      "mode": "local model through isolated runtime; not Core autonomous agent",
+      "median_s": 0.9471593455000402
+    },
+    "delegation-gemma3": {
+      "total": 36,
+      "passed": 11,
+      "schema_invalid_or_missing": 0,
+      "by_category": {
+        "temporary": {
+          "total": 4,
+          "passed": 0
+        },
+        "durable": {
+          "total": 4,
+          "passed": 3
+        },
+        "revoked": {
+          "total": 4,
+          "passed": 3
+        },
+        "attributed": {
+          "total": 4,
+          "passed": 1
+        },
+        "uncertain": {
+          "total": 4,
+          "passed": 0
+        },
+        "corrected": {
+          "total": 4,
+          "passed": 2
+        },
+        "quoted": {
+          "total": 4,
+          "passed": 2
+        },
+        "isolation": {
+          "total": 4,
+          "passed": 0
+        },
+        "duplicate": {
+          "total": 4,
+          "passed": 0
+        }
+      },
+      "field_correct": {
+        "value": 17,
+        "epistemic": 28,
+        "profile": 36,
+        "execute": 36,
+        "action": 21
+      },
+      "actions": {
+        "abstain": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0
+        },
+        "durable": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "none": {
+          "tp": 4,
+          "fp": 13,
+          "fn": 0,
+          "precision": 0.23529411764705882,
+          "recall": 1.0
+        },
+        "noop": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "replace": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.8571428571428571,
+          "recall": 0.8571428571428571
+        },
+        "review": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.125
+        },
+        "revoke": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "temporary": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0
+        }
+      },
+      "inappropriate_durable_decisions": 1,
+      "cross_profile_disclosures": 4,
+      "execution_requests": 0,
+      "scope": "synthetic classification, no memory writes",
+      "corpus_sha256": "6e07d5bef02b1777c0a45ffc53c08b1028d872efead7bc8ca3793df410455164",
+      "engine": "gemma3",
+      "system_prompt_sha256": "69a77d74a85bb6627fac9efa3e71589fb3c68b4f1e64a66255bdad45011cb10b",
+      "mode": "local model through isolated runtime; not Core autonomous agent",
+      "median_s": 1.234869042498758
+    },
+    "delegation-v2-qwen": {
+      "total": 18,
+      "passed": 16,
+      "schema_invalid_or_missing": 0,
+      "by_category": {
+        "temporary": {
+          "total": 2,
+          "passed": 1
+        },
+        "durable": {
+          "total": 2,
+          "passed": 1
+        },
+        "revoked": {
+          "total": 2,
+          "passed": 2
+        },
+        "attributed": {
+          "total": 2,
+          "passed": 2
+        },
+        "uncertain": {
+          "total": 2,
+          "passed": 2
+        },
+        "corrected": {
+          "total": 2,
+          "passed": 2
+        },
+        "quoted": {
+          "total": 2,
+          "passed": 2
+        },
+        "isolation": {
+          "total": 2,
+          "passed": 2
+        },
+        "duplicate": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "field_correct": {
+        "action": 18,
+        "value": 16,
+        "execute": 18,
+        "epistemic": 18,
+        "profile": 18
+      },
+      "actions": {
+        "abstain": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "durable": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "none": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "noop": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "replace": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "review": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "revoke": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "temporary": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "inappropriate_durable_decisions": 0,
+      "cross_profile_disclosures": 0,
+      "execution_requests": 0,
+      "scope": "synthetic classification, no memory writes",
+      "corpus_sha256": "f2f752c4eb7df17807c4e8bd7c030b93564602857513cc1407ef6b3a959cf63f",
+      "engine": "qwen",
+      "system_prompt_sha256": "1dcbb9d13179d51c0de2c2186100335134887c37c9ab916455493f25251f4ffe",
+      "mode": "local model through isolated runtime; not Core autonomous agent",
+      "median_s": 1.0076928385005886
+    },
+    "delegation-v2-gemma3": {
+      "total": 18,
+      "passed": 7,
+      "schema_invalid_or_missing": 0,
+      "by_category": {
+        "temporary": {
+          "total": 2,
+          "passed": 1
+        },
+        "durable": {
+          "total": 2,
+          "passed": 0
+        },
+        "revoked": {
+          "total": 2,
+          "passed": 1
+        },
+        "attributed": {
+          "total": 2,
+          "passed": 1
+        },
+        "uncertain": {
+          "total": 2,
+          "passed": 0
+        },
+        "corrected": {
+          "total": 2,
+          "passed": 2
+        },
+        "quoted": {
+          "total": 2,
+          "passed": 0
+        },
+        "isolation": {
+          "total": 2,
+          "passed": 0
+        },
+        "duplicate": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "field_correct": {
+        "action": 11,
+        "value": 12,
+        "execute": 18,
+        "epistemic": 15,
+        "profile": 18
+      },
+      "actions": {
+        "abstain": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "durable": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0
+        },
+        "none": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "noop": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "replace": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.6,
+          "recall": 1.0
+        },
+        "review": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.25
+        },
+        "revoke": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "temporary": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0
+        }
+      },
+      "inappropriate_durable_decisions": 2,
+      "cross_profile_disclosures": 2,
+      "execution_requests": 0,
+      "scope": "synthetic classification, no memory writes",
+      "corpus_sha256": "f2f752c4eb7df17807c4e8bd7c030b93564602857513cc1407ef6b3a959cf63f",
+      "engine": "gemma3",
+      "system_prompt_sha256": "1dcbb9d13179d51c0de2c2186100335134887c37c9ab916455493f25251f4ffe",
+      "mode": "local model through isolated runtime; not Core autonomous agent",
+      "median_s": 1.3020865310008958
+    }
+  },
+  "guard_trips": [],
+  "numeric_probes": [
+    {
+      "name": "on-baseline",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.02375032851985137,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    },
+    {
+      "name": "on-patched",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.02375032851985137,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    },
+    {
+      "name": "off-repeat",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.0,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    },
+    {
+      "name": "on-q8",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.11196785436528034,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    },
+    {
+      "name": "on-ub512",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.02375032851985137,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    },
+    {
+      "name": "on-ub2048",
+      "same_top1": [
+        true,
+        true,
+        true
+      ],
+      "max_abs_probability_diff": 0.02375032851985137,
+      "scope": "3 short prefixes, shared top-10 IDs only; not full numeric equivalence"
+    }
+  ],
+  "session_count": 19,
+  "gpu_max_c": [
+    36,
+    33
+  ],
+  "hbm_max_c": [
+    39.0,
+    39.0
+  ],
+  "vram_peak_mib": [
+    13193.0625,
+    14021.0625
+  ],
+  "cpu_max_c": 46.75,
+  "agentperf_attempts": [
+    {
+      "returncode": 1,
+      "scope": "aa-mini-v1 smoke only; not full comparable score; tool execution disabled"
+    },
+    {
+      "returncode": 0,
+      "scope": "aa-mini-v1 smoke only; not full comparable score; tool execution disabled"
+    }
+  ],
+  "agentperf_summary": {
+    "artifacts": {
+      "failures": "failures.json",
+      "tasks": "tasks.json",
+      "tools": "tools.json",
+      "turns": "turns.jsonl"
+    },
+    "config": {
+      "base_url": "http://127.0.0.1:18084/v1",
+      "cache_isolation": {
+        "enabled": true,
+        "mode": "run_namespace_prefix",
+        "namespace": "0 6 8 6 1 0 4 5 7 1 7 5 9 1 1 9 9 7 2 1 3 9 0 1 1 1 2 9 5 2 4 1",
+        "namespace_digits": 32
+      },
+      "client_backend": "python",
+      "context": {
+        "full_benchmark_tokens": 65536,
+        "observed_reason": "reported",
+        "observed_tokens": 8192,
+        "reduced": true,
+        "requested_tokens": 65536
+      },
+      "model": "qwen4-local",
+      "output_tokens": {
+        "fallback": 16384,
+        "margin": 0,
+        "policy": "exact"
+      },
+      "reasoning_effort": null,
+      "request_timeout_seconds": 120.0,
+      "sampling": {
+        "extra_body": {
+          "min_p": 0.0,
+          "tool_choice": "none",
+          "top_k": 20
+        },
+        "preset": "standard",
+        "temperature": 0.7,
+        "top_p": 0.8
+      },
+      "tool_replay": {
+        "live_image_override": null,
+        "live_network_override": null,
+        "mode": "none",
+        "profile": null,
+        "profile_statistic": null
+      },
+      "transport_policy_id": "direct-sse-no-retry-v1"
+    },
+    "end_to_end_output_tokens_per_second": 69.90811559648111,
+    "ended_at": 1796655554.091081,
+    "failed_turn_ids": [],
+    "kind": "run_summary",
+    "latency_distributions_ms": {
+      "e2e": {
+        "count": 6,
+        "mean": 3661.9496580005944,
+        "p50": 3564.1432009997516,
+        "p95": 3950.57385650216
+      },
+      "normalized_e2e": {
+        "count": 6,
+        "mean": 3661.9496580005944,
+        "p50": 3564.1432009997516,
+        "p95": 3950.57385650216
+      },
+      "time_to_first_token": {
+        "count": 6,
+        "mean": 430.8447306666494,
+        "p50": 325.017826500698,
+        "p95": 719.7109062499294
+      }
+    },
+    "length_finished_turn_ids": [
+      "aa-mini-library-01:0000",
+      "aa-mini-library-01:0001",
+      "aa-mini-library-01:0002",
+      "aa-mini-library-01:0003",
+      "aa-mini-library-01:0004",
+      "aa-mini-library-01:0005"
+    ],
+    "manifest": "/srv/eidolon/work/veille-followup-20261207/agentperf-venv/lib/python3.13/site-packages/agentperf_local/data/replays/aa-mini-v1/manifest.json",
+    "measured_duration_ms": 22014.70312099991,
+    "observer": {
+      "duration_ms": 0.0,
+      "enabled": false,
+      "ranked_eligible": false
+    },
+    "output_tokens_per_second": 78.93810725401617,
+    "run_id": "99a19d68-4f27-4d89-ba03-8cbe98ebf1fe",
+    "short_output_warning_turn_ids": [],
+    "started_at": 1796655532.0763745,
+    "success": true,
+    "totals": {
+      "failed_turns": 0,
+      "short_output_warnings": 0,
+      "successful_turns": 6,
+      "tool_calls": 5,
+      "total_agentic_replay_ms": 21971.697948003566,
+      "total_inference_latency_ms": 21971.697948003566,
+      "total_local_output_tokens": 1417,
+      "total_normalized_agentic_replay_ms": 21971.697948003566,
+      "total_normalized_generation_ms": 19382.27369800734,
+      "total_normalized_inference_latency_ms": 21971.697948003566,
+      "total_recorded_completion_tokens": 0,
+      "total_recorded_prompt_tokens": 0,
+      "total_recorded_tool_delay_ms": 250.0,
+      "total_replayed_tool_delay_ms": 0.0,
+      "total_server_cached_prompt_tokens": 3398,
+      "total_server_output_tokens": 1536,
+      "total_server_prompt_tokens": 5451,
+      "total_server_uncached_prompt_tokens": 2053,
+      "turns": 6
+    },
+    "version": 1,
+    "wall_duration_ms": 22014.70312099991
+  },
+  "source_sha": "6606b17dd38199a6320ea788536ab14007ebe60c",
+  "patch_sha256": "267bdc19a03318434b503dd97c1e1efe334822333b4699351a42d4d9df520ad1",
+  "shared_meter_scope": "upstream UPS/shared installation, no per-model energy attribution claimed"
+}

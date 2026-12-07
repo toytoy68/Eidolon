@@ -1,0 +1,13 @@
+{
+  "path": "/srv/eidolon/apps/benchmarks/volta-followup-20261207/Eidolon-veille-2026-12-07-preuves.tar.xz",
+  "size": 1699668,
+  "sha256": "5eaf6ae33fe873c0c0c8d4933010a3d96e6df8d2ab9bfa9ff524012fb029d281",
+  "files": 573,
+  "chat_zip": {
+    "name": "Eidolon-veille-2026-12-07-preuves.zip",
+    "bytes": 3874978,
+    "sha256": "47e6c0c42c3740507a4cf153cf8773b72d7c763d048615cbcffad3462eecfdbf",
+    "same_verified_members": 573
+  },
+  "note": "Private evidence archive retained on the test host and delivered to the owner; no public upload of raw hardware logs."
+}
